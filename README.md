@@ -1,13 +1,13 @@
 # UrbanVoice
 
-**A civic complaint platform where residents report problems on a map and follow the city's response, and staff triage and resolve them.**
+**A civic complaint platform where residents report problems on a map and follow the city's response, and staff track and resolve them.**
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black) ![React](https://img.shields.io/badge/React-19-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8) ![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ecf8e)
 
 **Live app:** [urban-voiceful.vercel.app](https://urban-voiceful.vercel.app/)
 
-Designed and built by [@eyobazeze](https://github.com/eyobazeze). The whole stack runs on free tiers.
-https://figma.com/@eyobazeze
+Designed and built by [@eyobazeze](https://figma.com/@eyobazeze). The whole stack runs on free tiers.
+https://www.figma.com/community/file/1539251016512130689
 ---
 
 ## What it does
@@ -142,5 +142,5 @@ Being upfront about what a free-tier portfolio project does not do:
 
 ## Credits
 
-- Designed in Figma by [@eyobazeze](https://github.com/eyobazeze): the [Urban Feedback - Complaint Platform (Community)](https://www.figma.com/community/file/1539251016512130689) file. The app follows that design and extends it where the product needed more, for example the optional "Near me" view and the example-report labels.
+- Designed in Figma by [@eyobazeze](https://figma.com/@eyobazeze): the [Urban Feedback - Complaint Platform (Community)](https://www.figma.com/community/file/1539251016512130689) file. The app follows that design and extends it where the product needed more, for example the optional "Near me" view and the example-report labels.
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
