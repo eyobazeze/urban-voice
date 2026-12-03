@@ -19,11 +19,24 @@ update storage.buckets
        allowed_mime_types = array['image/jpeg', 'image/png', 'image/webp']
  where id = 'report-photos';
 
--- 3. Citizens cannot set the fields only staff control (status, assignee, resolved time, created time)
+-- 3. Guard on what citizens can write into a report
+--    - photos must be files in this project's own photo bucket (no links to other websites, which could be
+--      used to see the IP address of everyone who opens the report), and at most 3
+--    - staff-controlled fields (status, assignee, resolved time, created time) cannot be set by citizens
 create or replace function reports_guard() returns trigger language plpgsql security definer set search_path = public as $$
 begin
   -- No signed-in user (SQL Editor, service role) or a staff member: no restrictions
   if auth.uid() is null or is_gov() then return new; end if;
+
+  if exists (
+    select 1 from unnest(new.photo_urls) as u
+    where u !~ '^https://[a-z0-9]+\.supabase\.co/storage/v1/object/public/report-photos/'
+  ) then
+    raise exception 'Photos must be uploaded through UrbanVoice';
+  end if;
+  if coalesce(array_length(new.photo_urls, 1), 0) > 3 then
+    raise exception 'A report can have at most 3 photos';
+  end if;
 
   if tg_op = 'INSERT' then
     new.status := 'submitted';
