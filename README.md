@@ -17,7 +17,7 @@ UrbanVoice has two sides that share one database, so an action on one side shows
 **For residents**
 - Report a problem in under a minute: pick a category, drop a pin on the map, add up to three photos (compressed in the browser before upload).
 - Follow every report through four steps: Submitted, In review, In progress, Resolved. Notes from the city appear on the report.
-- **Optional "Near me".** By default everyone sees the whole city. Switch on **Near me** to see only reports within 1, 2 or 5 km, with the distance on each card. 
+- **Optional "Near me".** By default everyone sees the whole city. Switch on **Near me** to see only reports within 1, 2 or 5 km, with the distance on each card. Your location stays in your browser and is never sent to a server.
 - Browse what neighbours are reporting on a map, like and comment on reports, share a link, and delete your own reports.
 - A profile with your reports and stats, and a settings page.
 
