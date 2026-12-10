@@ -34,7 +34,7 @@ UrbanVoice has two sides that share one database, so an action on one side shows
 |---|---|
 | ![Sign in](docs/screenshots/auth-login.png) | ![Staff dashboard](docs/screenshots/staff-dashboard.png) |
 | **Staff complaint page** | **A citizen sees the city's update** |
-| ![Staff complaint page](docs/screenshots/staff-complaint.png) | ![Citizen report page with the city's update](docs/screenshots/citizen-report.png) |
+| ![Staff complaint page](docs/screenshots/staff-complaint.png) | ![Citizen report page with the city's update](docs/screenshots/citizen-report.jpg) |
 | **Performance** | **On a phone** |
 | ![Staff performance](docs/screenshots/staff-performance.png) | <img src="docs/screenshots/citizen-mobile.png" width="260" alt="Reports list on a phone"> |
 
